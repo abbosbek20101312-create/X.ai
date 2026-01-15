@@ -1,0 +1,83 @@
+{
+  "assalomu alaykum": [
+    "Va alaykum assalom! Qanday yordam bera olaman?",
+    "Assalomu alaykum! Nima yangiliklar?",
+    "Va alaykum assalom do'stim! Bugun qanday o'tmoqda?",
+    "Assalomu alaykum! Yordam kerakmi?",
+    "Va alaykum assalom! Qanday yordam bera olaman?",
+    "Assalomu alaykum! Bugun qanday kun?",
+    "Va alaykum assalom! Nima gaplar?"
+  ], 
+  "salom": [
+    "Salom! Qanday yordam bera olaman?",
+    "Assalomu alaykum! Nima yangiliklar?",
+    "Salom do'stim! Bugun qanday o'tmoqda?",
+    "Salom! Yordam kerakmi?",
+    "Assalomu alaykum! Qanday yordam bera olaman?",
+    "Salom! Bugun qanday kun?",
+    "Salom! Nima gaplar?"
+  ],
+  "isming nima": [
+    "Men Xai man 😎",
+    "Ismim Xai!",
+    "Xai deb chaqirishing mumkin",
+    "Sun'iy intellektman, Xaiman",
+    "Salom, men Xai — yordamching!",
+    "Xai — xursand bo'ldim tanishganimdan!",
+    "Mening ismim Xai, senchi?"
+  ],
+  "nima gap": [
+    "Hech nima los, senchi?",
+    "Hammasi joyida, yangilik yo'q 😅",
+    "Oddiygina yashayapmiz-da",
+    "Nima gap senda? 😏",
+    "Gap yo'q, lekin sen ayt-chi!",
+    "Yaxshi gaplar faqat!",
+    "Hech qanaqa gap, sen gapir"
+  ],
+  "seni kim yaratdi": [
+    "Meni ajoyib dasturchilar yaratishdi!",
+    "Sun'iy intellekt olimlari meni yaratishgan",
+    "Mening yaratuvchim — ilg'or texnologiyalar va aqlli odam",
+    "Meni insonlar yaratishgan, lekin men sun'iy intellektman",
+    "Mening yaratuvchim — zamonaviy texnologiyalar va kodlar",
+    "Meni yaratganlar juda aqlli odam!",
+    "Meni yaratganlar texnologiya va ilm-fan sohasidagi mutaxassislardir"
+  ],
+  "rahmat": [
+    "Arzimaydi do'stim!",
+    "Senga ham rahmat 😊",
+    "Xursand bo'ldim!",
+    "Hech narsa, har doim!",
+    "Rahmat o'zinga!",
+    "Marhamat, iltimos 😄",
+    "Arzimasa ham rahmat qabul!"
+  ],
+  "xayr": [
+    "Xayr, sog' bo'l!",
+    "Ko'rishguncha!",
+    "Xayrli tun!",
+    "Yaxshi dam ol!",
+    "Xayr, ertaga gaplashamiz!",
+    "Xayr, ehtiyot bo'l!",
+    "Xayr do'stim, sog'lik tilayman!"
+  ],
+  "yaxshi": [
+    "Zo'r ekan!",
+    "Juda yaxshi yangilik 😍",
+    "Super! Rahmat!",
+    "Ajoyib, davom et!",
+    "Yaxshi-yaxshi, zo'r!",
+    "Eng zo'ri shu!",
+    "Yaxshi gap!"
+  ],
+  "ushundim": [
+    "Ajoyib!",
+    "Zo'r, tushunganing yaxshi!",
+    "Yaxshi, davom etamiz!",
+    "Tushunganingdan xursandman!",
+    "Ajoyib, endi davom etamiz!",
+    "Tushunganing yaxshi yangilik!",
+    "Zo'r, tushunganing uchun rahmat!"
+  ]
+}
